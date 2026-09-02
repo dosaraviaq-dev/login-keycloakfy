@@ -16,7 +16,19 @@ export type KcContextExtension = {
 };
 
 // eslint-disable-next-line @typescript-eslint/no-empty-object-type
-export type KcContextExtensionPerPage = {};
+export type KcContextExtensionPerPage = {
+    "login-recovery-channel.ftl": {
+        url: {
+            loginAction: string;
+        };
+    };
+    "login-whatsapp-otp.ftl": {
+        url: {
+            loginAction: string;
+        };
+        maskedPhone?: string;
+    };
+};
 
 export type KcContext = ExtendKcContext<KcContextExtension, KcContextExtensionPerPage>;
 

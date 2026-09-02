@@ -39,6 +39,8 @@ const Page_webauthn_error = lazy(() => import("./webauthn-error"));
 const Page_login_passkeys_conditional_authenticate = lazy(() => import("./login-passkeys-conditional-authenticate"));
 const Page_login_idp_link_confirm_override = lazy(() => import("./login-idp-link-confirm-override"));
 const Page_select_organization = lazy(() => import("./select-organization"));
+const Page_login_recovery_channel = lazy(() => import("./login-recovery-channel"));
+const Page_login_whatsapp_otp = lazy(() => import("./login-whatsapp-otp"));
 
 export function PageIndex() {
     const { kcContext } = useKcContext();
@@ -123,6 +125,10 @@ export function PageIndex() {
                         return <Page_login_idp_link_confirm_override />;
                     case "select-organization.ftl":
                         return <Page_select_organization />;
+                    case "login-recovery-channel.ftl":
+                        return <Page_login_recovery_channel />;
+                    case "login-whatsapp-otp.ftl":
+                        return <Page_login_whatsapp_otp />;
                 }
             })()}
         </Suspense>
